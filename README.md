@@ -17,8 +17,8 @@
 <sub><samp>SELECTED WORKS</samp></sub>
 
 ### [Keyless](https://github.com/proppro/keyless) ↗
-按住右 `Ctrl` 说话，松开即落字的 Windows 离线听写工具。<br />
-<sub>悬浮录音胶囊 · 个人词库记忆 · 双色主题 &nbsp;—&nbsp; <samp>WINDOWS X64 · C#</samp> · <a href="https://github.com/proppro/keyless/releases/latest">v0.1.16</a></sub>
+按住右 `Ctrl` 说话，松开即落字的 Windows 极简语音听写与智能整理工具。<br />
+<sub>悬浮录音胶囊 · 个人词库记忆 · 双色主题 &nbsp;—&nbsp; <samp>WINDOWS X64 · C#</samp> · <a href="https://github.com/proppro/keyless/releases/latest">最新版本</a></sub>
 
 ### [iDrop](https://github.com/proppro/iDrop) ↗
 iPhone 扫码即可向 Windows 11 发送照片、视频与文稿。<br />
